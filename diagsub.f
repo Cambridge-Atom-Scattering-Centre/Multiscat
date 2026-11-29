@@ -55,7 +55,7 @@ c     .......... find both eigenvalues and eigenvectors ..........
 c
       integer i,j,k,n,ii,nm
       double precision a(nm,n),d(n),e(n),z(nm,n)
-      double precision f,g,h,scale
+      double precision f,g,h,scale,hh
 c
 c     this subroutine is a translation of the algol procedure tred2,
 c     num. math. 11, 181-195(1968) by martin, reinsch, and wilkinson.
